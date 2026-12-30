@@ -7,11 +7,11 @@
     "fileName": "oculus-mc1.20.1-1.8.0.jar"
   },
   {
-    "id": "faithful",
-    "name": "Faithful 32x",
+    "id": "betterleaves",
+    "name": "Better Leaves",
     "category": "resourcepacks",
     "url": "https://github.com/thebesttsd/tech-wf/raw/main/store/resourcepacks/Better-Leaves-9.6.zip",
-    "fileName": "Faithful32x.zip"
+    "fileName": "Better-Leaves-9.6.zip"
   },
   {
     "id": "complementary",
